@@ -1,0 +1,14 @@
+C:\nya\kse projects\intro to oop\task week 3\task week 3\bin\Debug\net10.0\task week 3.exe
+C:\nya\kse projects\intro to oop\task week 3\task week 3\bin\Debug\net10.0\task week 3.deps.json
+C:\nya\kse projects\intro to oop\task week 3\task week 3\bin\Debug\net10.0\task week 3.runtimeconfig.json
+C:\nya\kse projects\intro to oop\task week 3\task week 3\bin\Debug\net10.0\task week 3.dll
+C:\nya\kse projects\intro to oop\task week 3\task week 3\bin\Debug\net10.0\task week 3.pdb
+C:\nya\kse projects\intro to oop\task week 3\task week 3\obj\Debug\net10.0\task week 3.GeneratedMSBuildEditorConfig.editorconfig
+C:\nya\kse projects\intro to oop\task week 3\task week 3\obj\Debug\net10.0\task week 3.AssemblyInfoInputs.cache
+C:\nya\kse projects\intro to oop\task week 3\task week 3\obj\Debug\net10.0\task week 3.AssemblyInfo.cs
+C:\nya\kse projects\intro to oop\task week 3\task week 3\obj\Debug\net10.0\task week 3.csproj.CoreCompileInputs.cache
+C:\nya\kse projects\intro to oop\task week 3\task week 3\obj\Debug\net10.0\task week 3.dll
+C:\nya\kse projects\intro to oop\task week 3\task week 3\obj\Debug\net10.0\refint\task week 3.dll
+C:\nya\kse projects\intro to oop\task week 3\task week 3\obj\Debug\net10.0\task week 3.pdb
+C:\nya\kse projects\intro to oop\task week 3\task week 3\obj\Debug\net10.0\task week 3.genruntimeconfig.cache
+C:\nya\kse projects\intro to oop\task week 3\task week 3\obj\Debug\net10.0\ref\task week 3.dll
